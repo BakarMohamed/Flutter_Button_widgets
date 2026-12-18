@@ -24,20 +24,28 @@ class DicePage extends StatelessWidget {
       
       children: <Widget>[
         Expanded(
-          child:Padding(
-           padding: const EdgeInsets.all(16.0),
+          child:TextButton(
+            onPressed:() {
+              print('Left Butoon got pressed');
+            },
+          
            child:Image.asset('images/dice1.png'),
           ),
+          
 
 
         ),
         Expanded(
-          child: Padding(
-            padding: const EdgeInsets.all(16.0),
+          child:TextButton(
+            onPressed:() {
+              print('Right Button got pressed ');
+            },
+          
           
           child:Image.asset('images/dice1.png'),
           ),
-        )
+        ),
+        
       ]
     ),
     );
